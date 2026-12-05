@@ -197,7 +197,7 @@ window.TRIP = {
     { name: 'Vuelos Finnair HAM → NGO / NGO → HAM', when: '16 y 31 may · comprobar que haya vuelo esos días', status: 'pendiente' },
     { name: 'Chichu Art Museum (hora fija)', when: '19 may · entradas online', status: 'pendiente' },
     { name: 'Teshima Art Museum (hora fija)', when: '20 may · entradas online', status: 'pendiente' },
-    { name: 'Hotel Wright Style, Naoshima (1 noche)', when: '19 may · reservado en Booking.com (Economy Twin), cancelación gratis hasta el 16 may', status: 'hecho' },
+    { name: 'Hotel Wright Style, Naoshima (1 noche)', when: '19 may · reservado en Booking.com, cancelación gratis hasta el 16 may', status: 'hecho' },
     { name: 'Tour en barco a Gunkanjima', when: '24 may · depende del mar', status: 'pendiente' },
     { name: 'Vuelo Nagasaki → Naha', when: '25 may', status: 'pendiente' },
     { name: 'Ferry a Zamami', when: '26 may', status: 'pendiente' },
