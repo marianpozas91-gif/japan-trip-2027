@@ -56,7 +56,7 @@ window.TRIP = {
         { type: 'stop', time: '17:00', name: 'Kurashiki Denim Street', jp: '倉敷デニムストリート', note: 'Denim japonés. Mandar desde el hotel las maletas grandes a Fukuoka.', wiki: 'Japanese denim', lat: 34.5958, lng: 133.7724, cat: 'compras' },
         { type: 'stop', time: '19:00', name: 'Cena: mariscos del mar interior', jp: '瀬戸内', note: '[Restaurante por elegir]', wiki: 'Seto Inland Sea', lat: 34.5966, lng: 133.7715, cat: 'comida', status: 'reservar' }
       ] },
-    { date: '2027-05-19', area: 'setouchi', title: 'Naoshima, la isla del arte', hotel: 'Hotel Wright Style (Naoshima)',
+    { date: '2027-05-19', area: 'setouchi', title: 'Naoshima, la isla del arte', hotel: 'Hotel Wright Style (Naoshima) · reservado',
       weather: [25, 16], rain: 'Casi todo es interior (museos): la lluvia molesta poco.',
       items: [
         { type: 'leg', time: '08:00', text: 'JR Kurashiki → Okayama → Uno · ~1 h · ferry a Miyanoura 20 min · ¥300' },
@@ -197,7 +197,7 @@ window.TRIP = {
     { name: 'Vuelos Finnair HAM → NGO / NGO → HAM', when: '16 y 31 may · comprobar que haya vuelo esos días', status: 'pendiente' },
     { name: 'Chichu Art Museum (hora fija)', when: '19 may · entradas online', status: 'pendiente' },
     { name: 'Teshima Art Museum (hora fija)', when: '20 may · entradas online', status: 'pendiente' },
-    { name: 'Hotel Wright Style, Naoshima (1 noche)', when: '19 may · Booking.com, cancelación gratis hasta el 16 may', status: 'pendiente' },
+    { name: 'Hotel Wright Style, Naoshima (1 noche)', when: '19 may · reservado en Booking.com (Economy Twin), cancelación gratis hasta el 16 may', status: 'hecho' },
     { name: 'Tour en barco a Gunkanjima', when: '24 may · depende del mar', status: 'pendiente' },
     { name: 'Vuelo Nagasaki → Naha', when: '25 may', status: 'pendiente' },
     { name: 'Ferry a Zamami', when: '26 may', status: 'pendiente' },
