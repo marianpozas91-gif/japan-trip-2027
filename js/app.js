@@ -237,7 +237,7 @@
       </aside>
     </div>
     <div class="grid" style="margin-top:20px">
-      <div class="card"><div class="lbl">Vuelos internacionales</div><p style="font-size:14px;margin:8px 0 0"><b>Finnair</b> Hamburgo → Helsinki → Nagoya. El vuelo HEL–NGO sale a las 00:45 y llega a las 19:35. Es de temporada, unos 4 por semana: comprobar que opere el 16 y el 31 de mayo.</p></div>
+      <div class="card"><div class="lbl">Vuelos internacionales</div><p style="font-size:14px;margin:8px 0 0"><b>Finnair</b> Hamburgo → Helsinki → Nagoya. El vuelo HEL–NGO sale a las 00:45 y llega a las 19:35. Es de temporada, unos 4 por semana: comprobar que opere el 16 de mayo y el 1 de junio.</p></div>
       <div class="card"><div class="lbl">Envío de maletas</div><p style="font-size:14px;margin:8px 0 0">Enviar las maletas grandes el 18 de mayo desde el hotel de Kurashiki al hotel de Fukuoka (takkyūbin, ~¥2.500 por maleta) y hacer Naoshima/Teshima solo con mochila.</p></div>
       <div class="card"><div class="lbl">Okinawa sin coche</div><p style="font-size:14px;margin:8px 0 0">En Naha: Yui Rail (monorraíl, acepta Suica) y taxis, que son baratos. Para el norte: tour en bus de un día (Churaumi, Kouri, Manzamo). Para los resorts de Onna: Airport Limousine Bus, que para en la puerta de los hoteles. Alternativa al tour: autobús Yanbaru Express hasta Motobu.</p></div>
     </div>`;

@@ -5,7 +5,7 @@ window.TRIP = {
   subtitle: 'Setouchi · Fukuoka · Nagasaki · Okinawa',
   departure: '2027-05-16T18:00:00+02:00', // salida desde Hamburgo (hora aprox.)
   start: '2027-05-16',
-  end: '2027-05-31',
+  end: '2027-06-01',
 
   // Zonas: color e info general
   areas: {
@@ -20,11 +20,12 @@ window.TRIP = {
   // Bases (para la barra de ruta)
   bases: [
     { area: 'nagoya',   label: 'Nagoya 名古屋',      dates: '17 may', nights: 1 },
-    { area: 'setouchi', label: 'Okayama · Kurashiki · Naoshima', dates: '18–20 may', nights: 2 },
-    { area: 'fukuoka',  label: 'Fukuoka 福岡',       dates: '20–23 may', nights: 3 },
-    { area: 'nagasaki', label: 'Nagasaki 長崎',      dates: '23–25 may', nights: 2 },
-    { area: 'okinawa',  label: 'Okinawa 沖縄',       dates: '25–30 may', nights: 5 },
-    { area: 'nagoya',   label: 'Nagoya 名古屋',      dates: '30 may', nights: 1 }
+    { area: 'setouchi', label: 'Kurashiki 倉敷',     dates: '18 may', nights: 1 },
+    { area: 'setouchi', label: 'Naoshima 直島',      dates: '19–21 may', nights: 2 },
+    { area: 'fukuoka',  label: 'Fukuoka 福岡',       dates: '21–24 may', nights: 3 },
+    { area: 'nagasaki', label: 'Nagasaki 長崎',      dates: '24–26 may', nights: 2 },
+    { area: 'okinawa',  label: 'Okinawa 沖縄',       dates: '26–31 may', nights: 5 },
+    { area: 'nagoya',   label: 'Nagoya 名古屋',      dates: '31 may', nights: 1 }
   ],
 
   // Días. type: 'stop' (lugar) o 'leg' (trayecto). wiki: título en Wikipedia en inglés para la foto; wikiJa: título en Wikipedia en japonés si no hay en inglés.
@@ -56,32 +57,43 @@ window.TRIP = {
         { type: 'stop', time: '17:00', name: 'Kurashiki Denim Street', jp: '倉敷デニムストリート', note: 'Denim japonés. Mandar desde el hotel las maletas grandes a Fukuoka.', wiki: 'Japanese denim', lat: 34.5958, lng: 133.7724, cat: 'compras' },
         { type: 'stop', time: '19:00', name: 'Cena: mariscos del mar interior', jp: '瀬戸内', note: '[Restaurante por elegir]', wiki: 'Seto Inland Sea', lat: 34.5966, lng: 133.7715, cat: 'comida', status: 'reservar' }
       ] },
-    { date: '2027-05-19', area: 'setouchi', title: 'Naoshima, la isla del arte', hotel: '[Benesse House o alojamiento en Naoshima]',
+    { date: '2027-05-19', area: 'setouchi', title: 'Naoshima (1): museos del sur', hotel: '[Benesse House o alojamiento en Naoshima] · noche 1 de 2',
       weather: [25, 16], rain: 'Casi todo es interior (museos): la lluvia molesta poco.',
       items: [
         { type: 'leg', time: '08:30', text: 'JR Kurashiki → Okayama → Uno · ~1 h · ferry a Miyanoura 20 min · ¥300' },
-        { type: 'stop', time: '10:30', name: 'Chichu Art Museum', jp: '地中美術館', note: 'Monet, Turrell y De Maria bajo tierra. Entrada con hora: reservar online. Cierra lunes.', wiki: 'Chichu Art Museum', lat: 34.4497, lng: 133.9875, cat: 'visitas', status: 'reservar' },
-        { type: 'stop', time: '13:30', name: 'Benesse House Museum', jp: 'ベネッセハウス', note: 'Museo-hotel de Tadao Ando junto al mar.', wiki: 'Benesse House', lat: 34.4457, lng: 133.9938, cat: 'visitas' },
-        { type: 'stop', time: '15:30', name: 'Calabaza amarilla', jp: '南瓜', note: 'La calabaza de Yayoi Kusama en el muelle. Foto obligatoria.', wiki: 'Naoshima', lat: 34.4467, lng: 133.9917, cat: 'visitas' },
-        { type: 'stop', time: '16:30', name: 'Art House Project, Honmura', jp: '家プロジェクト', note: 'Casas antiguas convertidas en obras de arte.', wiki: 'Art House Project', lat: 34.4589, lng: 134.0053, cat: 'visitas' }
+        { type: 'stop', time: '10:00', name: 'Bici eléctrica en Miyanoura', jp: '宮浦港', note: 'Alquilar bicis eléctricas en el puerto para no depender del bus, que se llena. Dejar maletas en el alojamiento o en taquillas.', wiki: 'Naoshima', lat: 34.4628, lng: 133.9956, cat: 'transporte' },
+        { type: 'stop', time: '11:00', name: 'Chichu Art Museum', jp: '地中美術館', note: 'Monet, Turrell y De Maria bajo tierra. Entrada con hora: reservar online. Cierra lunes.', wiki: 'Chichu Art Museum', lat: 34.4497, lng: 133.9875, cat: 'visitas', status: 'reservar' },
+        { type: 'stop', time: '13:30', name: 'Museo Lee Ufan', jp: '李禹煥美術館', note: 'Edificio de Tadao Ando, muy tranquilo. ~45 min.', wiki: 'Lee Ufan Museum', wikiJa: '李禹煥美術館', lat: 34.4479, lng: 133.9866, cat: 'visitas' },
+        { type: 'stop', time: '14:30', name: 'Valley Gallery', jp: 'ヴァレーギャラリー', note: 'Las bolas de acero de Kusama ("Narcissus Garden") en un pequeño valle.', wikiJa: 'ヴァレーギャラリー', wiki: 'Narcissus Garden', lat: 34.4465, lng: 133.9900, cat: 'visitas' },
+        { type: 'stop', time: '15:30', name: 'Benesse House Museum', jp: 'ベネッセハウス', note: 'Museo-hotel de Tadao Ando junto al mar.', wiki: 'Benesse House', lat: 34.4457, lng: 133.9938, cat: 'visitas' },
+        { type: 'stop', time: '17:30', name: 'Calabaza amarilla al atardecer', jp: '南瓜', note: 'La calabaza de Yayoi Kusama en el muelle, con menos gente al final del día.', wiki: 'Pumpkin (Kusama)', wikiJa: '南瓜 (草間彌生)', lat: 34.4467, lng: 133.9917, cat: 'visitas' }
       ] },
-    { date: '2027-05-20', area: 'setouchi', title: 'Teshima y tren a Fukuoka', hotel: '[Hotel en Tenjin o Hakata]',
-      weather: [25, 16], rain: 'El museo es interior; el resto es transporte.',
+    { date: '2027-05-20', area: 'setouchi', title: 'Naoshima (2): Teshima y Honmura', hotel: '[Benesse House o alojamiento en Naoshima] · noche 2 de 2',
+      weather: [25, 16], rain: 'Teshima Art Museum y las casas-arte son interiores.',
       items: [
-        { type: 'leg', time: '09:00', text: 'Ferry Naoshima → Teshima (Ieura) · ~20 min' },
+        { type: 'leg', time: '09:00', text: 'Ferry Miyanoura → Teshima (Ieura) · ~20 min · bici eléctrica o bus en Teshima' },
         { type: 'stop', time: '10:00', name: 'Teshima Art Museum', jp: '豊島美術館', note: 'Una gota de agua dentro de una concha de hormigón. Entrada con hora. Cierra martes.', wiki: 'Teshima Art Museum', lat: 34.4908, lng: 134.0845, cat: 'visitas', status: 'reservar' },
-        { type: 'leg', time: '13:00', text: 'Ferry Teshima → Uno · JR a Okayama · Shinkansen a Hakata ~1 h 45' },
-        { type: 'stop', time: '18:30', name: 'Llegada a Fukuoka', jp: '博多駅', note: 'Recoger las maletas enviadas desde Kurashiki.', wiki: 'Hakata Station', lat: 33.5902, lng: 130.4207, cat: 'hotel' }
+        { type: 'stop', time: '12:00', name: 'Almuerzo en Teshima', jp: '豊島', note: 'Café con vistas a los arrozales en terrazas. [Lugar por elegir]', wiki: 'Teshima (Kagawa)', lat: 34.4880, lng: 134.0800, cat: 'comida' },
+        { type: 'leg', time: '13:30', text: 'Ferry Teshima → Naoshima (Honmura) · ~20 min' },
+        { type: 'stop', time: '14:30', name: 'Art House Project, Honmura', jp: '家プロジェクト', note: 'Casas antiguas convertidas en obras de arte. Entrada combinada.', wiki: 'Art House Project', lat: 34.4589, lng: 134.0053, cat: 'visitas' },
+        { type: 'stop', time: '16:00', name: 'Ando Museum', jp: 'ANDO MUSEUM', note: 'Casa de madera de 100 años con un interior de hormigón de Tadao Ando.', wiki: 'Tadao Ando', lat: 34.4583, lng: 134.0047, cat: 'visitas' },
+        { type: 'stop', time: '17:30', name: 'Calabaza roja y baño I♥湯', jp: '直島銭湯 I♥湯', note: 'La calabaza roja en Miyanoura y el baño público decorado por Shinro Ohtake.', wikiJa: '直島銭湯', wiki: 'Naoshima', lat: 34.4617, lng: 133.9970, cat: 'visitas' }
       ] },
-    { date: '2027-05-21', area: 'fukuoka', title: 'Fukuoka: día de shopping', hotel: '[Hotel en Tenjin o Hakata]',
+    { date: '2027-05-21', area: 'fukuoka', title: 'Tren a Fukuoka', hotel: '[Hotel en Tenjin o Hakata]',
+      weather: [25, 17], rain: 'Canal City está al lado de los yatai y es cubierto.',
+      items: [
+        { type: 'leg', time: '09:30', text: 'Ferry Miyanoura → Uno · JR a Okayama · Shinkansen a Hakata ~1 h 45' },
+        { type: 'stop', time: '14:00', name: 'Llegada a Fukuoka', jp: '博多駅', note: 'Recoger las maletas enviadas desde Kurashiki.', wiki: 'Hakata Station', lat: 33.5902, lng: 130.4207, cat: 'hotel' },
+        { type: 'stop', time: '16:30', name: 'Ohori Park', jp: '大濠公園', note: 'Paseo junto al lago para descansar.', wiki: 'Ōhori Park', lat: 33.5862, lng: 130.3765, cat: 'visitas' },
+        { type: 'stop', time: '19:30', name: 'Yatai de Nakasu', jp: '中洲屋台', note: 'Puestos callejeros junto al río: ramen tonkotsu, yakitori, oden.', wiki: 'Yatai (food cart)', lat: 33.5930, lng: 130.4058, cat: 'comida' }
+      ] },
+    { date: '2027-05-22', area: 'fukuoka', title: 'Fukuoka: día de shopping', hotel: '[Hotel en Tenjin o Hakata]',
       weather: [25, 17], rain: 'Tenjin Chikagai es un centro comercial subterráneo: perfecto si llueve.',
       items: [
         { type: 'stop', time: '10:30', name: 'Tenjin y Tenjin Chikagai', jp: '天神地下街', note: 'Grandes almacenes (Iwataya, Daimaru, Parco) y la calle subterránea.', wiki: 'Tenjin, Fukuoka', lat: 33.5913, lng: 130.3989, cat: 'compras' },
-        { type: 'stop', time: '14:00', name: 'Daimyo', jp: '大名', note: 'Tiendas pequeñas, ropa vintage y cafés.', wiki: 'Chūō-ku, Fukuoka', lat: 33.5880, lng: 130.3940, cat: 'compras' },
-        { type: 'stop', time: '17:00', name: 'Ohori Park', jp: '大濠公園', note: 'Paseo junto al lago para descansar.', wiki: 'Ōhori Park', lat: 33.5862, lng: 130.3765, cat: 'visitas' },
-        { type: 'stop', time: '19:30', name: 'Yatai de Nakasu', jp: '中洲屋台', note: 'Puestos callejeros junto al río: ramen tonkotsu, yakitori, oden.', wiki: 'Yatai (food cart)', lat: 33.5930, lng: 130.4058, cat: 'comida' }
+        { type: 'stop', time: '14:00', name: 'Daimyo', jp: '大名', note: 'Tiendas pequeñas, ropa vintage y cafés.', wiki: 'Chūō-ku, Fukuoka', lat: 33.5880, lng: 130.3940, cat: 'compras' }
       ] },
-    { date: '2027-05-22', area: 'fukuoka', title: 'Hakata y Dazaifu', hotel: '[Hotel en Tenjin o Hakata]',
+    { date: '2027-05-23', area: 'fukuoka', title: 'Hakata y Dazaifu', hotel: '[Hotel en Tenjin o Hakata]',
       weather: [25, 17], rain: 'Canal City y JR Hakata City (todo cubierto).',
       items: [
         { type: 'leg', time: '09:30', text: 'Nishitetsu Tenjin → Dazaifu · ~35 min · ~¥420' },
@@ -90,7 +102,7 @@ window.TRIP = {
         { type: 'stop', time: '17:00', name: 'JR Hakata City + Amu Plaza', jp: 'JR博多シティ', note: 'Tiendas en la estación y terraza en la azotea.', wiki: 'Hakata Station', lat: 33.5902, lng: 130.4207, cat: 'compras' },
         { type: 'stop', time: '19:30', name: 'Cena: motsunabe', jp: 'もつ鍋', note: 'El plato típico de Fukuoka. [Restaurante por elegir]', wiki: 'Motsunabe', lat: 33.5905, lng: 130.4150, cat: 'comida', status: 'reservar' }
       ] },
-    { date: '2027-05-23', area: 'nagasaki', title: 'Nagasaki histórico', hotel: '[Hotel cerca de Nagasaki Station]',
+    { date: '2027-05-24', area: 'nagasaki', title: 'Nagasaki histórico', hotel: '[Hotel cerca de Nagasaki Station]',
       weather: [24, 17], rain: 'Museo de Dejima y Museo de Historia y Cultura de Nagasaki.',
       items: [
         { type: 'leg', time: '09:00', text: 'Relay Kamome + Shinkansen Kamome Hakata → Nagasaki · ~1 h 20' },
@@ -99,28 +111,28 @@ window.TRIP = {
         { type: 'stop', time: '14:30', name: 'Oura Church + Glover Garden', jp: 'グラバー園', note: 'Iglesia patrimonio UNESCO y casas occidentales con vistas al puerto (con escaleras mecánicas).', wiki: 'Glover Garden', lat: 32.7339, lng: 129.8691, cat: 'visitas' },
         { type: 'stop', time: '19:00', name: 'Vista nocturna Mt Inasa', jp: '稲佐山', note: 'Subida en teleférico, sin caminar. Una de las vistas nocturnas más famosas de Japón.', wiki: 'Mount Inasa', lat: 32.7517, lng: 129.8536, cat: 'visitas' }
       ] },
-    { date: '2027-05-24', area: 'nagasaki', title: 'Gunkanjima y Parque de la Paz', hotel: '[Hotel cerca de Nagasaki Station]',
+    { date: '2027-05-25', area: 'nagasaki', title: 'Gunkanjima y Parque de la Paz', hotel: '[Hotel cerca de Nagasaki Station]',
       weather: [24, 17], rain: 'Si cancelan el barco: Museo de la Bomba Atómica y Museo de Dejima.',
       items: [
         { type: 'stop', time: '09:00', name: 'Gunkanjima (Isla Acorazado)', jp: '軍艦島', note: 'Tour en barco ~3 h a la isla minera abandonada. Depende del mar: reservar y tener plan B.', wiki: 'Hashima Island', lat: 32.6277, lng: 129.7386, cat: 'visitas', status: 'reservar' },
         { type: 'stop', time: '14:00', name: 'Parque de la Paz y Museo de la Bomba Atómica', jp: '平和公園', note: 'Visita serena, ~2 h.', wiki: 'Nagasaki Peace Park', lat: 32.7765, lng: 129.8634, cat: 'visitas' },
         { type: 'stop', time: '18:00', name: 'Cena en Shianbashi', jp: '思案橋', note: 'Zona de bares e izakayas.', wikiJa: '思案橋', lat: 32.7419, lng: 129.8812, cat: 'comida' }
       ] },
-    { date: '2027-05-25', area: 'okinawa', title: 'Vuelo a Okinawa', hotel: '[Hotel en Naha]',
+    { date: '2027-05-26', area: 'okinawa', title: 'Vuelo a Okinawa', hotel: '[Hotel en Naha]',
       weather: [28, 23], rain: 'Mercado Makishi y tiendas cubiertas de Heiwa-dori.',
       items: [
         { type: 'leg', time: '10:00', text: 'Vuelo Nagasaki → Naha (directo si hay; si no, vía Fukuoka) · [por reservar]' },
         { type: 'stop', time: '15:00', name: 'Kokusai-dori', jp: '国際通り', note: 'La calle principal de Naha: tiendas, awamori, comida local.', wiki: 'Kokusai-dōri', lat: 26.2150, lng: 127.6870, cat: 'compras' },
         { type: 'stop', time: '19:00', name: 'Cena: comida de Okinawa', jp: '沖縄料理', note: 'Goya champuru, Okinawa soba, rafute.', wiki: 'Okinawan cuisine', lat: 26.2140, lng: 127.6880, cat: 'comida' }
       ] },
-    { date: '2027-05-26', area: 'okinawa', title: 'Islas Kerama', hotel: '[Hotel en Naha]',
+    { date: '2027-05-27', area: 'okinawa', title: 'Islas Kerama', hotel: '[Hotel en Naha]',
       weather: [28, 23], rain: 'Si el mar está malo, cambiar con el día 29.',
       items: [
         { type: 'leg', time: '09:00', text: 'Ferry rápido Tomari → Zamami · ~50 min · reservar' },
         { type: 'stop', time: '10:30', name: 'Isla Zamami y playa Furuzamami', jp: '座間味島', note: 'Agua turquesa, snorkel desde la playa, sin caminatas.', wiki: 'Zamami, Okinawa', lat: 26.2285, lng: 127.3035, cat: 'naturaleza', status: 'reservar' },
         { type: 'leg', time: '16:00', text: 'Ferry de vuelta a Naha' }
       ] },
-    { date: '2027-05-27', area: 'okinawa', title: 'Norte de Okinawa en tour en bus', hotel: '[Hotel en Naha]',
+    { date: '2027-05-28', area: 'okinawa', title: 'Norte de Okinawa en tour en bus', hotel: '[Hotel en Naha]',
       weather: [28, 23], rain: 'El acuario ocupa medio día y es interior; el tour sale igual.',
       items: [
         { type: 'leg', time: '08:00', text: 'Tour de un día en bus desde Naha (recogida en el centro, guía) · ~¥7.000 por persona · reservar' },
@@ -129,14 +141,14 @@ window.TRIP = {
         { type: 'stop', time: '15:00', name: 'Isla Kouri', jp: '古宇利島', note: 'Puente sobre el mar y playa Tinu (la de los corazones).', wiki: 'Kōri Island', lat: 26.7016, lng: 128.0240, cat: 'naturaleza' },
         { type: 'leg', time: '18:30', text: 'Vuelta a Naha con el tour' }
       ] },
-    { date: '2027-05-28', area: 'okinawa', title: 'Día de resort', hotel: '[Resort en Onna]',
+    { date: '2027-05-29', area: 'okinawa', title: 'Día de resort', hotel: '[Resort en Onna]',
       weather: [28, 23], rain: 'American Village en Chatan: tiendas, cafés y atardecer (taxi ~30 min).',
       items: [
         { type: 'leg', time: '09:30', text: 'Airport Limousine Bus Naha → resort en Onna · ~1 h 15 · ~¥1.700 (o taxi ~¥8.000)' },
         { type: 'stop', time: '11:00', name: 'Playa del resort', jp: 'ビーチ', note: 'Día libre, sin horarios. El bus deja en la puerta del hotel.', wiki: 'Onna, Okinawa', lat: 26.4700, lng: 127.8300, cat: 'naturaleza' },
         { type: 'stop', time: '16:00', name: 'Mihama American Village', jp: '美浜アメリカンビレッジ', note: 'Opcional, en taxi desde el resort. Tiendas, cafés y atardecer.', wiki: 'Mihama American Village', lat: 26.3165, lng: 127.7570, cat: 'compras' }
       ] },
-    { date: '2027-05-29', area: 'okinawa', title: 'Naha y últimas compras', hotel: '[Hotel en Naha]',
+    { date: '2027-05-30', area: 'okinawa', title: 'Naha y últimas compras', hotel: '[Hotel en Naha]',
       weather: [28, 23], rain: 'Outlet y mercado: todo cubierto.',
       items: [
         { type: 'leg', time: '09:00', text: 'Airport Limousine Bus Onna → Naha · ~1 h 15 · dejar maletas en el hotel' },
@@ -144,13 +156,13 @@ window.TRIP = {
         { type: 'stop', time: '13:30', name: 'Mercado Makishi', jp: '第一牧志公設市場', note: 'Compras el pescado abajo y te lo cocinan arriba.', wiki: 'Makishi Public Market', lat: 26.2147, lng: 127.6893, cat: 'comida' },
         { type: 'stop', time: '16:00', name: 'Ashibinaa Outlet', jp: 'あしびなー', note: 'Outlet cerca del aeropuerto: bus desde Naha o taxi ~20 min.', wikiJa: '沖縄アウトレットモールあしびなー', lat: 26.1592, lng: 127.6550, cat: 'compras' }
       ] },
-    { date: '2027-05-30', area: 'nagoya', title: 'Vuelo a Nagoya', hotel: '[Hotel en Nagoya]',
+    { date: '2027-05-31', area: 'nagoya', title: 'Vuelo a Nagoya', hotel: '[Hotel en Nagoya]',
       weather: [26, 16], rain: 'Sakae tiene centros comerciales subterráneos.',
       items: [
         { type: 'leg', time: '11:00', text: 'Vuelo Naha → Nagoya (Centrair) · ~2 h 15 · [por reservar]' },
         { type: 'stop', time: '16:00', name: 'Sakae', jp: '栄', note: 'Últimas compras y cena de despedida.', wiki: 'Sakae, Nagoya', lat: 35.1700, lng: 136.9085, cat: 'compras' }
       ] },
-    { date: '2027-05-31', area: 'travel', title: 'Vuelta a casa', hotel: '—',
+    { date: '2027-06-01', area: 'travel', title: 'Vuelta a casa', hotel: '—',
       weather: null, rain: null,
       items: [
         { type: 'leg', time: 'mañana', text: 'Meitetsu μSKY a Centrair · 28 min' },
@@ -166,17 +178,19 @@ window.TRIP = {
     { date: '18 may', from: 'Okayama', to: 'Kurashiki', how: 'JR Sanyo Line', fare: 330, jr: true },
     { date: '19 may', from: 'Kurashiki', to: 'Uno', how: 'JR local', fare: 900, jr: true },
     { date: '19 may', from: 'Uno', to: 'Naoshima', how: 'Ferry', fare: 300, jr: false },
-    { date: '20 may', from: 'Naoshima', to: 'Teshima → Uno', how: 'Ferries', fare: 1800, jr: false },
-    { date: '20 may', from: 'Uno', to: 'Hakata (Fukuoka)', how: 'JR + Shinkansen', fare: 15800, jr: true },
-    { date: '22 may', from: 'Tenjin', to: 'Dazaifu (ida y vuelta)', how: 'Nishitetsu', fare: 840, jr: false },
-    { date: '23 may', from: 'Hakata', to: 'Nagasaki', how: 'Relay Kamome + Shinkansen', fare: 5500, jr: true },
-    { date: '25 may', from: 'Nagasaki', to: 'Naha', how: 'Vuelo doméstico', fare: 25000, jr: false, status: 'reservar' },
-    { date: '26 may', from: 'Naha', to: 'Zamami (ida y vuelta)', how: 'Ferry rápido', fare: 6000, jr: false, status: 'reservar' },
-    { date: '27 may', from: 'Naha', to: 'Norte de Okinawa (ida y vuelta)', how: 'Tour en bus de un día', fare: 7000, jr: false, status: 'reservar' },
-    { date: '28 may', from: 'Naha', to: 'Onna', how: 'Airport Limousine Bus', fare: 1700, jr: false },
-    { date: '29 may', from: 'Onna', to: 'Naha', how: 'Airport Limousine Bus', fare: 1700, jr: false },
-    { date: '30 may', from: 'Naha', to: 'Nagoya', how: 'Vuelo doméstico', fare: 22000, jr: false, status: 'reservar' },
-    { date: '31 may', from: 'Nagoya', to: 'Hamburgo (vía Helsinki)', how: 'Finnair', fare: null, jr: false }
+    { date: '20 may', from: 'Naoshima', to: 'Teshima (ida y vuelta)', how: 'Ferries', fare: 1400, jr: false },
+    { date: '19–20 may', from: 'Naoshima', to: '', how: 'Bicis eléctricas (2 días)', fare: 3000, jr: false },
+    { date: '21 may', from: 'Naoshima', to: 'Uno', how: 'Ferry', fare: 300, jr: false },
+    { date: '21 may', from: 'Uno', to: 'Hakata (Fukuoka)', how: 'JR + Shinkansen', fare: 15800, jr: true },
+    { date: '23 may', from: 'Tenjin', to: 'Dazaifu (ida y vuelta)', how: 'Nishitetsu', fare: 840, jr: false },
+    { date: '24 may', from: 'Hakata', to: 'Nagasaki', how: 'Relay Kamome + Shinkansen', fare: 5500, jr: true },
+    { date: '26 may', from: 'Nagasaki', to: 'Naha', how: 'Vuelo doméstico', fare: 25000, jr: false, status: 'reservar' },
+    { date: '27 may', from: 'Naha', to: 'Zamami (ida y vuelta)', how: 'Ferry rápido', fare: 6000, jr: false, status: 'reservar' },
+    { date: '28 may', from: 'Naha', to: 'Norte de Okinawa (ida y vuelta)', how: 'Tour en bus de un día', fare: 7000, jr: false, status: 'reservar' },
+    { date: '29 may', from: 'Naha', to: 'Onna', how: 'Airport Limousine Bus', fare: 1700, jr: false },
+    { date: '30 may', from: 'Onna', to: 'Naha', how: 'Airport Limousine Bus', fare: 1700, jr: false },
+    { date: '31 may', from: 'Naha', to: 'Nagoya', how: 'Vuelo doméstico', fare: 22000, jr: false, status: 'reservar' },
+    { date: '1 jun', from: 'Nagoya', to: 'Hamburgo (vía Helsinki)', how: 'Finnair', fare: null, jr: false }
   ],
   jrPass14: 80000, // precio del JR Pass 14 días (ordinario), verificar
 
@@ -189,16 +203,16 @@ window.TRIP = {
   ],
 
   reservations: [
-    { name: 'Vuelos Finnair HAM → NGO / NGO → HAM', when: '16 y 31 may · comprobar que haya vuelo esos días', status: 'pendiente' },
+    { name: 'Vuelos Finnair HAM → NGO / NGO → HAM', when: '16 may y 1 jun · comprobar que haya vuelo esos días', status: 'pendiente' },
     { name: 'Chichu Art Museum (hora fija)', when: '19 may · entradas online', status: 'pendiente' },
     { name: 'Teshima Art Museum (hora fija)', when: '20 may · entradas online', status: 'pendiente' },
-    { name: 'Alojamiento en Naoshima', when: '19 may · hay pocas plazas', status: 'pendiente' },
-    { name: 'Tour en barco a Gunkanjima', when: '24 may · depende del mar', status: 'pendiente' },
-    { name: 'Vuelo Nagasaki → Naha', when: '25 may', status: 'pendiente' },
-    { name: 'Ferry a Zamami', when: '26 may', status: 'pendiente' },
-    { name: 'Tour en bus al norte de Okinawa (Churaumi, Kouri, Manzamo)', when: '27 may', status: 'pendiente' },
-    { name: 'Vuelo Naha → Nagoya', when: '30 may', status: 'pendiente' },
-    { name: 'Hoteles (Nagoya, Kurashiki, Fukuoka, Nagasaki, Naha, Onna)', when: '17–30 may', status: 'pendiente' }
+    { name: 'Alojamiento en Naoshima (2 noches)', when: '19–20 may · hay pocas plazas, reservar pronto', status: 'pendiente' },
+    { name: 'Tour en barco a Gunkanjima', when: '25 may · depende del mar', status: 'pendiente' },
+    { name: 'Vuelo Nagasaki → Naha', when: '26 may', status: 'pendiente' },
+    { name: 'Ferry a Zamami', when: '27 may', status: 'pendiente' },
+    { name: 'Tour en bus al norte de Okinawa (Churaumi, Kouri, Manzamo)', when: '28 may', status: 'pendiente' },
+    { name: 'Vuelo Naha → Nagoya', when: '31 may', status: 'pendiente' },
+    { name: 'Hoteles (Nagoya, Kurashiki, Fukuoka, Nagasaki, Naha, Onna)', when: '17–31 may', status: 'pendiente' }
   ],
 
   budget: [
