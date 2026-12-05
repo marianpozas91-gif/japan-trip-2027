@@ -115,26 +115,29 @@ window.TRIP = {
         { type: 'stop', time: '10:30', name: 'Isla Zamami y playa Furuzamami', jp: '座間味島', note: 'Agua turquesa, snorkel desde la playa, sin caminatas.', wiki: 'Zamami, Okinawa', lat: 26.2285, lng: 127.3035, cat: 'naturaleza', status: 'reservar' },
         { type: 'leg', time: '16:00', text: 'Ferry de vuelta a Naha' }
       ] },
-    { date: '2027-05-27', area: 'okinawa', title: 'Norte de Okinawa en coche', hotel: '[Resort en Onna]',
-      weather: [28, 23], rain: 'El acuario ocupa medio día y es interior.',
+    { date: '2027-05-27', area: 'okinawa', title: 'Norte de Okinawa en tour en bus', hotel: '[Hotel en Naha]',
+      weather: [28, 23], rain: 'El acuario ocupa medio día y es interior; el tour sale igual.',
       items: [
-        { type: 'leg', time: '08:30', text: 'Recoger coche de alquiler en Naha · ~1 h 45 hasta Motobu' },
-        { type: 'stop', time: '10:30', name: 'Okinawa Churaumi Aquarium', jp: '沖縄美ら海水族館', note: 'Tiburones ballena en uno de los tanques más grandes del mundo.', wiki: 'Okinawa Churaumi Aquarium', lat: 26.6944, lng: 127.8779, cat: 'visitas' },
-        { type: 'stop', time: '14:00', name: 'Isla Kouri', jp: '古宇利島', note: 'Puente sobre el mar y playa Tinu (la de los corazones).', wiki: 'Kōri Island', lat: 26.7016, lng: 128.0240, cat: 'naturaleza' },
-        { type: 'stop', time: '17:30', name: 'Cabo Manzamo', jp: '万座毛', note: 'Acantilado al atardecer, 10 min a pie desde el parking.', wiki: 'Cape Manzamo', lat: 26.5045, lng: 127.8505, cat: 'naturaleza' }
+        { type: 'leg', time: '08:00', text: 'Tour de un día en bus desde Naha (recogida en el centro, guía) · ~¥7.000 por persona · reservar' },
+        { type: 'stop', time: '09:30', name: 'Cabo Manzamo', jp: '万座毛', note: 'Acantilado sobre el mar, paseo corto y llano.', wiki: 'Cape Manzamo', lat: 26.5045, lng: 127.8505, cat: 'naturaleza' },
+        { type: 'stop', time: '11:30', name: 'Okinawa Churaumi Aquarium', jp: '沖縄美ら海水族館', note: 'Tiburones ballena en uno de los tanques más grandes del mundo.', wiki: 'Okinawa Churaumi Aquarium', lat: 26.6944, lng: 127.8779, cat: 'visitas', status: 'reservar' },
+        { type: 'stop', time: '15:00', name: 'Isla Kouri', jp: '古宇利島', note: 'Puente sobre el mar y playa Tinu (la de los corazones).', wiki: 'Kōri Island', lat: 26.7016, lng: 128.0240, cat: 'naturaleza' },
+        { type: 'leg', time: '18:30', text: 'Vuelta a Naha con el tour' }
       ] },
     { date: '2027-05-28', area: 'okinawa', title: 'Día de resort', hotel: '[Resort en Onna]',
-      weather: [28, 23], rain: 'American Village en Chatan: tiendas, cafés y atardecer.',
+      weather: [28, 23], rain: 'American Village en Chatan: tiendas, cafés y atardecer (taxi ~30 min).',
       items: [
-        { type: 'stop', time: '10:00', name: 'Playa del resort', jp: 'ビーチ', note: 'Día libre, sin horarios.', wiki: 'Onna, Okinawa', lat: 26.4700, lng: 127.8300, cat: 'naturaleza' },
-        { type: 'stop', time: '16:00', name: 'Mihama American Village', jp: '美浜アメリカンビレッジ', note: 'Tiendas, cafés y atardecer frente al mar.', wiki: 'Mihama American Village', lat: 26.3165, lng: 127.7570, cat: 'compras' }
+        { type: 'leg', time: '09:30', text: 'Airport Limousine Bus Naha → resort en Onna · ~1 h 15 · ~¥1.700 (o taxi ~¥8.000)' },
+        { type: 'stop', time: '11:00', name: 'Playa del resort', jp: 'ビーチ', note: 'Día libre, sin horarios. El bus deja en la puerta del hotel.', wiki: 'Onna, Okinawa', lat: 26.4700, lng: 127.8300, cat: 'naturaleza' },
+        { type: 'stop', time: '16:00', name: 'Mihama American Village', jp: '美浜アメリカンビレッジ', note: 'Opcional, en taxi desde el resort. Tiendas, cafés y atardecer.', wiki: 'Mihama American Village', lat: 26.3165, lng: 127.7570, cat: 'compras' }
       ] },
     { date: '2027-05-29', area: 'okinawa', title: 'Naha y últimas compras', hotel: '[Hotel en Naha]',
       weather: [28, 23], rain: 'Outlet y mercado: todo cubierto.',
       items: [
-        { type: 'stop', time: '10:30', name: 'Castillo de Shuri', jp: '首里城', note: 'En reconstrucción tras el incendio de 2019: se puede ver el proceso.', wiki: 'Shuri Castle', lat: 26.2170, lng: 127.7195, cat: 'visitas' },
-        { type: 'stop', time: '13:00', name: 'Mercado Makishi', jp: '第一牧志公設市場', note: 'Compras el pescado abajo y te lo cocinan arriba.', wiki: 'Makishi Public Market', lat: 26.2147, lng: 127.6893, cat: 'comida' },
-        { type: 'stop', time: '16:00', name: 'Ashibinaa Outlet', jp: 'あしびなー', note: 'Outlet cerca del aeropuerto. Devolver el coche.', wikiJa: '沖縄アウトレットモールあしびなー', lat: 26.1592, lng: 127.6550, cat: 'compras' }
+        { type: 'leg', time: '09:00', text: 'Airport Limousine Bus Onna → Naha · ~1 h 15 · dejar maletas en el hotel' },
+        { type: 'stop', time: '11:00', name: 'Castillo de Shuri', jp: '首里城', note: 'En reconstrucción tras el incendio de 2019. Se llega en Yui Rail (monorraíl, acepta Suica).', wiki: 'Shuri Castle', lat: 26.2170, lng: 127.7195, cat: 'visitas' },
+        { type: 'stop', time: '13:30', name: 'Mercado Makishi', jp: '第一牧志公設市場', note: 'Compras el pescado abajo y te lo cocinan arriba.', wiki: 'Makishi Public Market', lat: 26.2147, lng: 127.6893, cat: 'comida' },
+        { type: 'stop', time: '16:00', name: 'Ashibinaa Outlet', jp: 'あしびなー', note: 'Outlet cerca del aeropuerto: bus desde Naha o taxi ~20 min.', wikiJa: '沖縄アウトレットモールあしびなー', lat: 26.1592, lng: 127.6550, cat: 'compras' }
       ] },
     { date: '2027-05-30', area: 'nagoya', title: 'Vuelo a Nagoya', hotel: '[Hotel en Nagoya]',
       weather: [26, 16], rain: 'Sakae tiene centros comerciales subterráneos.',
@@ -163,7 +166,9 @@ window.TRIP = {
     { date: '23 may', from: 'Hakata', to: 'Nagasaki', how: 'Relay Kamome + Shinkansen', fare: 5500, jr: true },
     { date: '25 may', from: 'Nagasaki', to: 'Naha', how: 'Vuelo doméstico', fare: 25000, jr: false, status: 'reservar' },
     { date: '26 may', from: 'Naha', to: 'Zamami (ida y vuelta)', how: 'Ferry rápido', fare: 6000, jr: false, status: 'reservar' },
-    { date: '27–29 may', from: 'Okinawa', to: '', how: 'Coche de alquiler (3 días)', fare: 24000, jr: false, status: 'reservar' },
+    { date: '27 may', from: 'Naha', to: 'Norte de Okinawa (ida y vuelta)', how: 'Tour en bus de un día', fare: 7000, jr: false, status: 'reservar' },
+    { date: '28 may', from: 'Naha', to: 'Onna', how: 'Airport Limousine Bus', fare: 1700, jr: false },
+    { date: '29 may', from: 'Onna', to: 'Naha', how: 'Airport Limousine Bus', fare: 1700, jr: false },
     { date: '30 may', from: 'Naha', to: 'Nagoya', how: 'Vuelo doméstico', fare: 22000, jr: false, status: 'reservar' },
     { date: '31 may', from: 'Nagoya', to: 'Hamburgo (vía Helsinki)', how: 'Finnair', fare: null, jr: false }
   ],
@@ -171,7 +176,7 @@ window.TRIP = {
 
   // Lugares extra (no están en ningún día todavía)
   extraPlaces: [
-    { name: 'Itoshima', jp: '糸島', area: 'fukuoka', cat: 'naturaleza', note: 'Costa con cafés y el torii en el mar de Futamigaura. Mejor en coche.', wiki: 'Itoshima', lat: 33.6440, lng: 130.1980 },
+    { name: 'Itoshima', jp: '糸島', area: 'fukuoka', cat: 'naturaleza', note: 'Costa con cafés y el torii en el mar de Futamigaura. Tren JR Chikuhi hasta Chikuzen-Maebaru y bus o taxi.', wiki: 'Itoshima', lat: 33.6440, lng: 130.1980 },
     { name: 'Kojima Jeans Street', jp: '児島ジーンズストリート', area: 'setouchi', cat: 'compras', note: 'La capital del denim japonés, a 30 min de Kurashiki.', wiki: 'Japanese denim', lat: 34.4636, lng: 133.8100 },
     { name: 'Okinawa World', jp: 'おきなわワールド', area: 'okinawa', cat: 'visitas', note: 'Cueva de estalactitas y pueblo tradicional. Bueno si llueve.', wikiJa: '玉泉洞', lat: 26.1404, lng: 127.7480 },
     { name: 'Hakata Riverain / Kawabata', jp: '川端商店街', area: 'fukuoka', cat: 'compras', note: 'Galería comercial antigua cubierta.', wiki: 'Kawabata Shopping Arcade', lat: 33.5944, lng: 130.4068 }
@@ -185,7 +190,7 @@ window.TRIP = {
     { name: 'Tour en barco a Gunkanjima', when: '24 may · depende del mar', status: 'pendiente' },
     { name: 'Vuelo Nagasaki → Naha', when: '25 may', status: 'pendiente' },
     { name: 'Ferry a Zamami', when: '26 may', status: 'pendiente' },
-    { name: 'Coche de alquiler en Okinawa', when: '27–29 may · llevar permiso internacional', status: 'pendiente' },
+    { name: 'Tour en bus al norte de Okinawa (Churaumi, Kouri, Manzamo)', when: '27 may', status: 'pendiente' },
     { name: 'Vuelo Naha → Nagoya', when: '30 may', status: 'pendiente' },
     { name: 'Hoteles (Nagoya, Kurashiki, Fukuoka, Nagasaki, Naha, Onna)', when: '17–30 may', status: 'pendiente' }
   ],
@@ -194,14 +199,14 @@ window.TRIP = {
     { name: 'Alojamiento', planned: 320000 },
     { name: 'Vuelos domésticos y ferries', planned: 90000 },
     { name: 'Trenes y transporte local', planned: 60000 },
-    { name: 'Coche en Okinawa', planned: 30000 },
+    { name: 'Tours y buses en Okinawa', planned: 25000 },
     { name: 'Comida', planned: 160000 },
     { name: 'Entradas y tours', planned: 40000 },
     { name: 'Compras', planned: 150000 }
   ],
 
   packing: [
-    'Pasaportes', 'Permiso internacional de conducir (para Okinawa)', 'Ropa ligera + una chaqueta fina',
+    'Pasaportes', 'Ropa ligera + una chaqueta fina',
     'Bañador, gafas de snorkel', 'Protector solar resistente al agua', 'Paraguas plegable / chubasquero',
     'Zapatos fáciles de quitar', 'Toallita de mano', 'Monedero para monedas', 'Bolsita para basura (hay pocas papeleras)',
     'Adaptador de enchufe tipo A (100 V)', 'Batería externa', 'Medicinas básicas', 'eSIM o pocket wifi'

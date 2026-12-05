@@ -239,7 +239,7 @@
     <div class="grid" style="margin-top:20px">
       <div class="card"><div class="lbl">Vuelos internacionales</div><p style="font-size:14px;margin:8px 0 0"><b>Finnair</b> Hamburgo → Helsinki → Nagoya. El vuelo HEL–NGO sale a las 00:45 y llega a las 19:35. Es de temporada, unos 4 por semana: comprobar que opere el 16 y el 31 de mayo.</p></div>
       <div class="card"><div class="lbl">Envío de maletas</div><p style="font-size:14px;margin:8px 0 0">Enviar las maletas grandes el 18 de mayo desde el hotel de Kurashiki al hotel de Fukuoka (takkyūbin, ~¥2.500 por maleta) y hacer Naoshima/Teshima solo con mochila.</p></div>
-      <div class="card"><div class="lbl">Coche en Okinawa</div><p style="font-size:14px;margin:8px 0 0">Okinawa no tiene trenes fuera de Naha. Hace falta permiso internacional de conducir (Convención de Ginebra 1949) o, con carné alemán, la traducción oficial de JAF. Se conduce por la izquierda.</p></div>
+      <div class="card"><div class="lbl">Okinawa sin coche</div><p style="font-size:14px;margin:8px 0 0">En Naha: Yui Rail (monorraíl, acepta Suica) y taxis, que son baratos. Para el norte: tour en bus de un día (Churaumi, Kouri, Manzamo). Para los resorts de Onna: Airport Limousine Bus, que para en la puerta de los hoteles. Alternativa al tour: autobús Yanbaru Express hasta Motobu.</p></div>
     </div>`;
   }
 
@@ -314,7 +314,6 @@
         <ul style="font-size:14px;line-height:1.7;margin:8px 0 0;padding-left:18px">
           <li>Rellenar Visit Japan Web (QR de inmigración y aduana)</li>
           <li>Seguro de viaje</li><li>eSIM o pocket wifi</li>
-          <li>Permiso internacional de conducir para Okinawa</li>
           <li>Pasaporte encima para compras libres de impuestos</li>
           <li>Direcciones de hoteles en japonés (para taxis)</li>
           <li>Copias offline de billetes y reservas</li>
