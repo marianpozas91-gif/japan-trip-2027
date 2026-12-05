@@ -22,7 +22,7 @@
   const save = () => localStorage.setItem(KEY, JSON.stringify(store));
 
   // ---------- fotos (Wikipedia) ----------
-  const PKEY = 'tabi-photos-v1';
+  const PKEY = 'tabi-photos-v2';
   const photoCache = JSON.parse(localStorage.getItem(PKEY) || '{}');
   async function wikiSummary(lang, title) {
     const url = 'https://' + lang + '.wikipedia.org/api/rest_v1/page/summary/' + encodeURIComponent(title.replace(/ /g, '_'));
@@ -33,8 +33,8 @@
     return { src: j.thumbnail.source, page: j.content_urls && j.content_urls.desktop ? j.content_urls.desktop.page : '' };
   }
   async function loadPhoto(el) {
-    const wiki = el.dataset.wiki, jp = el.dataset.jp;
-    const key = wiki || jp;
+    const wiki = el.dataset.wiki, jp = el.dataset.wikija || el.dataset.jp;
+    const key = wiki + '|' + jp;
     if (!key) return;
     let p = photoCache[key];
     if (p === undefined) {
@@ -48,8 +48,8 @@
     el.innerHTML = '<img loading="lazy" alt="' + esc(el.dataset.alt) + '" src="' + esc(p.src) + '">' +
       (p.page ? '<a class="cred" href="' + esc(p.page) + '" target="_blank" rel="noopener">Wikipedia</a>' : '');
   }
-  const photo = (o) => o.wiki || o.jp
-    ? '<div class="photo" data-wiki="' + esc(o.wiki || '') + '" data-jp="' + esc(o.jp || '') + '" data-alt="' + esc(o.name) + '">sin foto</div>'
+  const photo = (o) => o.wiki || o.jp || o.wikiJa
+    ? '<div class="photo" data-wiki="' + esc(o.wiki || '') + '" data-jp="' + esc(o.jp || '') + '" data-wikija="' + esc(o.wikiJa || '') + '" data-alt="' + esc(o.name) + '">sin foto</div>'
     : '<div class="photo">sin foto</div>';
 
   // ---------- Google Maps ----------
