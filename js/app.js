@@ -1,7 +1,9 @@
 /* Tabi · app del viaje a Japón. Sin dependencias de build: solo abre index.html. */
 (function () {
   'use strict';
-  const T = window.TRIP;
+  const VERS = { original: window.TRIP, nuevo: window.TRIP_NUEVO || window.TRIP };
+  const VER = VERS[localStorage.getItem('tabi-version')] ? localStorage.getItem('tabi-version') : 'original';
+  const T = VERS[VER];
   const app = document.getElementById('app');
   const DOW = ['dom', 'lun', 'mar', 'mié', 'jue', 'vie', 'sáb'];
   const MON = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
@@ -17,7 +19,7 @@
   const dayIndex = (date) => T.days.findIndex((d) => d.date === date);
 
   // ---------- guardado local ----------
-  const KEY = 'tabi-v1';
+  const KEY = VER === 'original' ? 'tabi-v1' : 'tabi-v1-' + VER;
   const store = Object.assign({ res: {}, pack: {}, notes: {}, spent: {}, rate: 170 }, JSON.parse(localStorage.getItem(KEY) || '{}'));
   const save = () => localStorage.setItem(KEY, JSON.stringify(store));
 
@@ -366,6 +368,20 @@
     render.first = false;
     window.scrollTo(0, 0);
   }
+  // ---------- selector de versión ----------
+  (function () {
+    const box = document.createElement('div');
+    box.className = 'vtoggle'; box.setAttribute('role', 'group'); box.setAttribute('aria-label', 'Versión del itinerario');
+    box.innerHTML = '<span class="lbl">Versión</span>' + [['original', 'Original'], ['nuevo', 'Nuevo orden']]
+      .map(([k, t]) => `<button type="button" data-ver="${k}" aria-pressed="${k === VER}" class="${k === VER ? 'on' : ''}">${t}</button>`).join('');
+    box.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-ver]');
+      if (!b || b.dataset.ver === VER) return;
+      localStorage.setItem('tabi-version', b.dataset.ver);
+      location.reload();
+    });
+    document.querySelector('.top').appendChild(box);
+  })();
   render.first = true;
   window.addEventListener('hashchange', render);
   render();

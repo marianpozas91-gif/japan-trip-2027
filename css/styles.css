@@ -114,3 +114,7 @@ td{padding:10px;border-bottom:1px solid var(--line2);vertical-align:top}
 
 .glink{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;margin-top:6px;text-decoration:none}
 .glink:hover{text-decoration:underline}
+.vtoggle{display:flex;align-items:center;gap:4px;padding:4px;border-radius:999px;background:#fff;border:1px solid #DDD8CC}
+.vtoggle .lbl{padding:0 8px 0 10px}
+.vtoggle button{border:0;background:transparent;padding:8px 14px;border-radius:999px;font:600 14px Inter,sans-serif;color:var(--ink2);cursor:pointer}
+.vtoggle button.on{background:var(--accent);color:#fff}
