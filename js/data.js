@@ -57,7 +57,7 @@ window.TRIP = {
         { type: 'stop', time: '17:00', name: 'Kurashiki Denim Street', jp: '倉敷デニムストリート', note: 'Denim japonés. Mandar desde el hotel las maletas grandes a Fukuoka.', wiki: 'Japanese denim', lat: 34.5958, lng: 133.7724, cat: 'compras' },
         { type: 'stop', time: '19:00', name: 'Cena: mariscos del mar interior', jp: '瀬戸内', note: '[Restaurante por elegir]', wiki: 'Seto Inland Sea', lat: 34.5966, lng: 133.7715, cat: 'comida', status: 'reservar' }
       ] },
-    { date: '2027-05-19', area: 'setouchi', title: 'Naoshima (1): museos del sur', hotel: '[Benesse House o alojamiento en Naoshima] · noche 1 de 2',
+    { date: '2027-05-19', area: 'setouchi', title: 'Naoshima (1): museos del sur', hotel: 'Benesse House (ala Museum o Park) · noche 1 de 2 · ¡reservar ya!',
       weather: [25, 16], rain: 'Casi todo es interior (museos): la lluvia molesta poco.',
       items: [
         { type: 'leg', time: '08:30', text: 'JR Kurashiki → Okayama → Uno · ~1 h · ferry a Miyanoura 20 min · ¥300' },
@@ -65,10 +65,10 @@ window.TRIP = {
         { type: 'stop', time: '11:00', name: 'Chichu Art Museum', jp: '地中美術館', note: 'Monet, Turrell y De Maria bajo tierra. Entrada con hora: reservar online. Cierra lunes.', wiki: 'Chichu Art Museum', lat: 34.4497, lng: 133.9875, cat: 'visitas', status: 'reservar' },
         { type: 'stop', time: '13:30', name: 'Museo Lee Ufan', jp: '李禹煥美術館', note: 'Edificio de Tadao Ando, muy tranquilo. ~45 min.', wiki: 'Lee Ufan Museum', wikiJa: '李禹煥美術館', lat: 34.4479, lng: 133.9866, cat: 'visitas' },
         { type: 'stop', time: '14:30', name: 'Valley Gallery', jp: 'ヴァレーギャラリー', note: 'Las bolas de acero de Kusama ("Narcissus Garden") en un pequeño valle.', wikiJa: 'ヴァレーギャラリー', wiki: 'Narcissus Garden', lat: 34.4465, lng: 133.9900, cat: 'visitas' },
-        { type: 'stop', time: '15:30', name: 'Benesse House Museum', jp: 'ベネッセハウス', note: 'Museo-hotel de Tadao Ando junto al mar.', wiki: 'Benesse House', lat: 34.4457, lng: 133.9938, cat: 'visitas' },
+        { type: 'stop', time: '15:30', name: 'Benesse House Museum', jp: 'ベネッセハウス', note: 'Check-in en el hotel. Como huéspedes pueden volver al museo por la noche, casi sin gente.', wiki: 'Benesse House', lat: 34.4457, lng: 133.9938, cat: 'visitas', status: 'reservar' },
         { type: 'stop', time: '17:30', name: 'Calabaza amarilla al atardecer', jp: '南瓜', note: 'La calabaza de Yayoi Kusama en el muelle, con menos gente al final del día.', wiki: 'Pumpkin (Kusama)', wikiJa: '南瓜 (草間彌生)', lat: 34.4467, lng: 133.9917, cat: 'visitas' }
       ] },
-    { date: '2027-05-20', area: 'setouchi', title: 'Naoshima (2): Teshima y Honmura', hotel: '[Benesse House o alojamiento en Naoshima] · noche 2 de 2',
+    { date: '2027-05-20', area: 'setouchi', title: 'Naoshima (2): Teshima y Honmura', hotel: '[Guesthouse en Honmura/Miyanoura o ryokan Roka] · noche 2 de 2',
       weather: [25, 16], rain: 'Teshima Art Museum y las casas-arte son interiores.',
       items: [
         { type: 'leg', time: '09:00', text: 'Ferry Miyanoura → Teshima (Ieura) · ~20 min · bici eléctrica o bus en Teshima' },
@@ -206,7 +206,8 @@ window.TRIP = {
     { name: 'Vuelos Finnair HAM → NGO / NGO → HAM', when: '16 may y 1 jun · comprobar que haya vuelo esos días', status: 'pendiente' },
     { name: 'Chichu Art Museum (hora fija)', when: '19 may · entradas online', status: 'pendiente' },
     { name: 'Teshima Art Museum (hora fija)', when: '20 may · entradas online', status: 'pendiente' },
-    { name: 'Alojamiento en Naoshima (2 noches)', when: '19–20 may · hay pocas plazas, reservar pronto', status: 'pendiente' },
+    { name: 'Benesse House (noche del 19)', when: 'YA abierto: se reserva 180 días antes; en primavera se agota rápido', status: 'pendiente' },
+    { name: 'Guesthouse en Naoshima (noche del 20)', when: '1–2 meses antes', status: 'pendiente' },
     { name: 'Tour en barco a Gunkanjima', when: '25 may · depende del mar', status: 'pendiente' },
     { name: 'Vuelo Nagasaki → Naha', when: '26 may', status: 'pendiente' },
     { name: 'Ferry a Zamami', when: '27 may', status: 'pendiente' },
@@ -216,7 +217,7 @@ window.TRIP = {
   ],
 
   budget: [
-    { name: 'Alojamiento', planned: 320000 },
+    { name: 'Alojamiento', planned: 350000 },
     { name: 'Vuelos domésticos y ferries', planned: 90000 },
     { name: 'Trenes y transporte local', planned: 60000 },
     { name: 'Tours y buses en Okinawa', planned: 25000 },
