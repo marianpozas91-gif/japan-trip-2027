@@ -20,7 +20,7 @@ window.TRIP = {
   // Bases (para la barra de ruta)
   bases: [
     { area: 'nagoya',   label: 'Nagoya 名古屋',      dates: '17 may', nights: 1 },
-    { area: 'setouchi', label: 'Kurashiki + Naoshima', dates: '18–20 may', nights: 2 },
+    { area: 'setouchi', label: 'Okayama · Kurashiki · Naoshima', dates: '18–20 may', nights: 2 },
     { area: 'fukuoka',  label: 'Fukuoka 福岡',       dates: '20–23 may', nights: 3 },
     { area: 'nagasaki', label: 'Nagasaki 長崎',      dates: '23–25 may', nights: 2 },
     { area: 'okinawa',  label: 'Okinawa 沖縄',       dates: '25–30 may', nights: 5 },
@@ -42,13 +42,18 @@ window.TRIP = {
         { type: 'leg', time: '21:00', text: 'Meitetsu μSKY a Nagoya Station · 28 min · ~¥1,250' },
         { type: 'stop', time: '21:30', name: 'Hotel en Nagoya', jp: '名古屋駅', note: 'Cena rápida: miso-katsu o tebasaki en la estación.', wiki: 'Nagoya Station', lat: 35.1709, lng: 136.8815, cat: 'hotel' }
       ] },
-    { date: '2027-05-18', area: 'setouchi', title: 'Kurashiki, el barrio de los canales', hotel: '[Ryokan u hotel en Kurashiki Bikan]',
-      weather: [25, 15], rain: 'Ohara Museum of Art y tiendas cubiertas del barrio.',
+    { date: '2027-05-18', area: 'setouchi', title: 'Okayama y Kurashiki', hotel: '[Ryokan u hotel en Kurashiki Bikan]',
+      weather: [25, 15], rain: 'Museo del castillo de Okayama y Ohara Museum of Art: los dos son interiores.',
       items: [
-        { type: 'leg', time: '09:30', text: 'Shinkansen Nozomi Nagoya → Okayama · 1 h 40 · luego JR a Kurashiki 17 min' },
-        { type: 'stop', time: '12:00', name: 'Barrio histórico Bikan', jp: '倉敷美観地区', note: 'Canales con sauces, almacenes blancos, paseo en barca.', wiki: 'Kurashiki', lat: 34.5955, lng: 133.7718, cat: 'visitas' },
-        { type: 'stop', time: '14:00', name: 'Ohara Museum of Art', jp: '大原美術館', note: 'Primer museo de arte occidental de Japón. Cierra lunes.', wiki: 'Ōhara Museum of Art', lat: 34.5961, lng: 133.7708, cat: 'visitas' },
-        { type: 'stop', time: '16:00', name: 'Kurashiki Denim Street', jp: '倉敷デニムストリート', note: 'Denim japonés (Kojima está a 30 min si quieren más).', wiki: 'Japanese denim', lat: 34.5958, lng: 133.7724, cat: 'compras' },
+        { type: 'leg', time: '08:30', text: 'Shinkansen Nozomi Nagoya → Okayama · 1 h 40 · dejar maletas en las taquillas (coin lockers) de la estación' },
+        { type: 'leg', time: '10:15', text: 'Tranvía de Okayama a Shiroshita (~5 min, acepta Suica) y paseo de 10 min' },
+        { type: 'stop', time: '10:30', name: 'Jardín Kōraku-en', jp: '後楽園', note: 'Uno de los tres jardines más famosos de Japón. Caminos llanos, ~1 h 15.', wiki: 'Kōraku-en', lat: 34.6672, lng: 133.9354, cat: 'visitas' },
+        { type: 'stop', time: '12:00', name: 'Castillo de Okayama', jp: '岡山城', note: 'El "castillo del cuervo", negro. Se cruza un puente desde el jardín.', wiki: 'Okayama Castle', lat: 34.6652, lng: 133.9360, cat: 'visitas' },
+        { type: 'stop', time: '13:00', name: 'Almuerzo: bara-zushi', jp: 'ばら寿司', note: 'El sushi típico de Okayama, cerca de la estación. [Restaurante por elegir]', wikiJa: 'ばら寿司', lat: 34.6655, lng: 133.9185, cat: 'comida' },
+        { type: 'leg', time: '14:15', text: 'Recoger maletas · JR Sanyo Line Okayama → Kurashiki · 17 min · ~¥330' },
+        { type: 'stop', time: '15:00', name: 'Barrio histórico Bikan', jp: '倉敷美観地区', note: 'Canales con sauces, almacenes blancos, paseo en barca.', wiki: 'Kurashiki', lat: 34.5955, lng: 133.7718, cat: 'visitas' },
+        { type: 'stop', time: '15:45', name: 'Ohara Museum of Art', jp: '大原美術館', note: 'Primer museo de arte occidental de Japón. Cierra a las 17:00 y los lunes.', wiki: 'Ōhara Museum of Art', lat: 34.5961, lng: 133.7708, cat: 'visitas' },
+        { type: 'stop', time: '17:00', name: 'Kurashiki Denim Street', jp: '倉敷デニムストリート', note: 'Denim japonés. Mandar desde el hotel las maletas grandes a Fukuoka.', wiki: 'Japanese denim', lat: 34.5958, lng: 133.7724, cat: 'compras' },
         { type: 'stop', time: '19:00', name: 'Cena: mariscos del mar interior', jp: '瀬戸内', note: '[Restaurante por elegir]', wiki: 'Seto Inland Sea', lat: 34.5966, lng: 133.7715, cat: 'comida', status: 'reservar' }
       ] },
     { date: '2027-05-19', area: 'setouchi', title: 'Naoshima, la isla del arte', hotel: '[Benesse House o alojamiento en Naoshima]',
@@ -157,7 +162,8 @@ window.TRIP = {
   legs: [
     { date: '16 may', from: 'Hamburgo', to: 'Nagoya (vía Helsinki)', how: 'Finnair', fare: null, jr: false, status: 'reservar' },
     { date: '17 may', from: 'Centrair', to: 'Nagoya Station', how: 'Meitetsu μSKY', fare: 1250, jr: false },
-    { date: '18 may', from: 'Nagoya', to: 'Kurashiki', how: 'Shinkansen + JR local', fare: 11900, jr: true },
+    { date: '18 may', from: 'Nagoya', to: 'Okayama', how: 'Shinkansen Nozomi', fare: 11600, jr: true },
+    { date: '18 may', from: 'Okayama', to: 'Kurashiki', how: 'JR Sanyo Line', fare: 330, jr: true },
     { date: '19 may', from: 'Kurashiki', to: 'Uno', how: 'JR local', fare: 900, jr: true },
     { date: '19 may', from: 'Uno', to: 'Naoshima', how: 'Ferry', fare: 300, jr: false },
     { date: '20 may', from: 'Naoshima', to: 'Teshima → Uno', how: 'Ferries', fare: 1800, jr: false },
