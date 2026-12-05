@@ -279,7 +279,8 @@
   function viewEsenciales() {
     const rate = Number(store.rate) || 170;
     const planned = T.budget.reduce((a, b) => a + b.planned, 0);
-    const spent = T.budget.reduce((a, b, i) => a + (Number(store.spent[i]) || 0), 0);
+    const spentOf = (b, i) => store.spent[i] != null ? (Number(store.spent[i]) || 0) : (b.spent || 0);
+    const spent = T.budget.reduce((a, b, i) => a + spentOf(b, i), 0);
     return `
     <h1 style="font-size:38px">Esenciales</h1>
     <p class="lead">Dinero, reservas, maleta, frases y clima. Lo que marques aquí se guarda en este navegador.</p>
@@ -288,7 +289,7 @@
         <div class="lbl">Presupuesto (para dos)</div>
         <div style="display:flex;align-items:baseline;gap:10px;margin:8px 0 6px;flex-wrap:wrap"><b style="font-size:28px">${yen(spent)}</b><span class="muted">de ${yen(planned)} · ≈ €${Math.round(spent / rate).toLocaleString('es-ES')} / €${Math.round(planned / rate).toLocaleString('es-ES')}</span></div>
         <label style="font-size:13px" class="muted">1 € = <input type="number" id="rate" value="${rate}" min="1" step="1" aria-label="Yenes por euro"> ¥ (edítalo)</label>
-        <div style="margin-top:12px">${T.budget.map((b, i) => { const s = Number(store.spent[i]) || 0; const pct = Math.min(100, Math.round(s / b.planned * 100)); return `
+        <div style="margin-top:12px">${T.budget.map((b, i) => { const s = spentOf(b, i); const pct = Math.min(100, Math.round(s / b.planned * 100)); return `
           <div style="margin-bottom:12px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:center;font-size:14px"><span>${esc(b.name)}</span><span><input type="number" min="0" step="1000" data-spent="${i}" value="${s || ''}" placeholder="0" aria-label="Gastado en ${esc(b.name)}"> / ${yen(b.planned)}</span></div>
           <div class="bar"><span class="${s > b.planned ? 'over' : ''}" style="width:${pct}%"></span></div></div>`; }).join('')}</div>
       </section>
