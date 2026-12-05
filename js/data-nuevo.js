@@ -101,7 +101,7 @@
           stop('2027-05-18', 'Kurashiki Denim Street', { time: '17:00', note: 'Denim japonés.' }),
           stop('2027-05-18', 'Cena: mariscos del mar interior', { time: '19:00' })
         ] },
-      { date: '2027-05-28', area: 'setouchi', title: 'Naoshima, la isla del arte', hotel: 'Hotel Wright Style (isla de Naoshima) · mover la reserva del 19 al 28 may',
+      { date: '2027-05-28', area: 'setouchi', title: 'Naoshima, la isla del arte', hotel: 'Hotel Wright Style (isla de Naoshima) · reservado',
         weather: [25, 16], rain: day('2027-05-19').rain, items: day('2027-05-19').items },
       { date: '2027-05-29', area: 'nagoya', title: 'Teshima y tren a Nagoya', hotel: NGO,
         weather: [26, 16], rain: 'El museo es interior; el resto es transporte.',
@@ -158,13 +158,13 @@
       { name: 'Tour o bus al norte de Okinawa (Churaumi, Kouri)', when: '21 may', status: 'pendiente' },
       { name: 'Vuelo Naha → Fukuoka', when: '22 may', status: 'pendiente' },
       { name: 'Tour en barco a Gunkanjima', when: '26 may · depende del mar', status: 'pendiente' },
-      { name: 'Mover Hotel Wright Style, Naoshima, al 28 may', when: 'ahora reservado para el 19 may · ver disponibilidad antes de cancelar', status: 'pendiente' },
+      { name: 'Hotel Wright Style, Naoshima (1 noche)', when: '28 may · reservado en Booking.com · Economy Twin · ¥21.800 pagado', status: 'hecho' },
       { name: 'Chichu Art Museum (hora fija)', when: '28 may · entradas online', status: 'pendiente' },
       { name: 'Teshima Art Museum (hora fija)', when: '29 may · entradas online', status: 'pendiente' },
       { name: 'Avisar a los hoteles de Fukuoka y Nagoya que llegan maletas por Yamato', when: 'Fukuoka 22 may · Nagoya 29 may · por email al reservar', status: 'pendiente' },
       { name: 'Hoteles (Naha, Onna, Fukuoka, Nagasaki, Kurashiki)', when: '17–28 may', status: 'pendiente' }
     ],
 
-    budget: O.budget.map((b) => b.name === 'Alojamiento' ? { name: b.name, planned: b.planned } : b)
+    budget: O.budget.map((b) => b.name === 'Alojamiento' ? { name: b.name, planned: b.planned, spent: 21800 } : b) // Wright Style 28 may
   });
 })();
