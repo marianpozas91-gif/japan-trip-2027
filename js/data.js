@@ -64,9 +64,9 @@ window.TRIP = {
         { type: 'stop', time: '10:15', name: 'Art House Project, Honmura', jp: '家プロジェクト', note: 'Casas antiguas convertidas en obras de arte. Entrada combinada.', wiki: 'Art House Project', lat: 34.4589, lng: 134.0053, cat: 'visitas' },
         { type: 'stop', time: '13:00', name: 'Chichu Art Museum', jp: '地中美術館', note: 'Monet, Turrell y De Maria bajo tierra. Entrada con hora: reservar online. Cierra lunes.', wiki: 'Chichu Art Museum', lat: 34.4497, lng: 133.9875, cat: 'visitas', status: 'reservar' },
         { type: 'stop', time: '15:00', name: 'Museo Lee Ufan', jp: '李禹煥美術館', note: 'Edificio de Tadao Ando, muy tranquilo. ~45 min.', wiki: 'Lee Ufan Museum', wikiJa: '李禹煥美術館', lat: 34.4479, lng: 133.9866, cat: 'visitas' },
-        { type: 'stop', time: '16:00', name: 'Valley Gallery', jp: 'ヴァレーギャラリー', note: 'Las bolas de acero de Kusama ("Narcissus Garden") en un pequeño valle.', wikiJa: 'ヴァレーギャラリー', wiki: 'Narcissus Garden', lat: 34.4465, lng: 133.9900, cat: 'visitas' },
+        { type: 'stop', time: '16:00', name: 'Valley Gallery', jp: 'ヴァレーギャラリー', note: 'Las bolas de acero de Kusama ("Narcissus Garden") en un pequeño valle.', wiki: 'Yayoi Kusama', lat: 34.4465, lng: 133.9900, cat: 'visitas' },
         { type: 'stop', time: '16:45', name: 'Benesse House Museum', jp: 'ベネッセハウス', note: 'Museo de Tadao Ando junto al mar. Abre hasta las 21:00, así que no hay prisa.', wiki: 'Benesse House', lat: 34.4457, lng: 133.9938, cat: 'visitas' },
-        { type: 'stop', time: '18:30', name: 'Calabaza amarilla al atardecer', jp: '南瓜', note: 'La calabaza de Yayoi Kusama en el muelle, con menos gente al final del día.', wiki: 'Pumpkin (Kusama)', wikiJa: '南瓜 (草間彌生)', lat: 34.4467, lng: 133.9917, cat: 'visitas' },
+        { type: 'stop', time: '18:30', name: 'Calabaza amarilla al atardecer', jp: '南瓜', note: 'La calabaza de Yayoi Kusama en el muelle, con menos gente al final del día.', wiki: 'Naoshima', lat: 34.4467, lng: 133.9917, cat: 'visitas' },
         { type: 'stop', time: '20:00', name: 'Calabaza roja y baño I♥湯', jp: '直島銭湯 I♥湯', note: 'De vuelta en Miyanoura: la calabaza roja y el baño público decorado por Shinro Ohtake.', wikiJa: '直島銭湯', wiki: 'Naoshima', lat: 34.4617, lng: 133.9970, cat: 'visitas' }
       ] },
     { date: '2027-05-20', area: 'setouchi', title: 'Teshima y tren a Fukuoka', hotel: '[Hotel en Tenjin o Hakata]',
