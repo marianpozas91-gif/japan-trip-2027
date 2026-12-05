@@ -69,11 +69,10 @@
     const m = L.map(id, { scrollWheelZoom: false });
     // Fondos de mapa que funcionan también abriendo index.html con doble clic (sin servidor).
     // Si uno falla, se cambia solo al siguiente.
-    const tiles = [
-      ['https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', '© OpenStreetMap · © CARTO', { subdomains: 'abcd' }],
-      ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', '© Esri · OpenStreetMap', {}],
-      ['https://tile.openstreetmap.org/{z}/{x}/{y}.png', '© OpenStreetMap', {}]
-    ];
+    const osm = ['https://tile.openstreetmap.org/{z}/{x}/{y}.png', '© OpenStreetMap', {}];
+    const esri = ['https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', '© Esri · OpenStreetMap', {}];
+    // OpenStreetMap bloquea páginas abiertas con doble clic (file://): ahí se usa Esri.
+    const tiles = location.protocol === 'file:' ? [esri, osm] : [osm, esri];
     let ti = 0, errs = 0, layer = null;
     const useTiles = () => {
       if (layer) m.removeLayer(layer);
