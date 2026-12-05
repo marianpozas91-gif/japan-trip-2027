@@ -49,7 +49,7 @@ window.TRIP = {
         { type: 'leg', time: '10:15', text: 'Tranvía de Okayama a Shiroshita (~5 min, acepta Suica) y paseo de 10 min' },
         { type: 'stop', time: '10:30', name: 'Jardín Kōraku-en', jp: '後楽園', note: 'Uno de los tres jardines más famosos de Japón. Caminos llanos, ~1 h 15.', wiki: 'Kōraku-en', lat: 34.6672, lng: 133.9354, cat: 'visitas' },
         { type: 'stop', time: '12:00', name: 'Castillo de Okayama', jp: '岡山城', note: 'El "castillo del cuervo", negro. Se cruza un puente desde el jardín.', wiki: 'Okayama Castle', lat: 34.6652, lng: 133.9360, cat: 'visitas' },
-        { type: 'stop', time: '13:00', name: 'Almuerzo: bara-zushi', jp: 'ばら寿司', note: 'El sushi típico de Okayama, cerca de la estación. [Restaurante por elegir]', wikiJa: 'ばら寿司', lat: 34.6655, lng: 133.9185, cat: 'comida' },
+        { type: 'stop', time: '13:00', name: 'Almuerzo: bara-zushi', jp: 'ばら寿司', note: 'El sushi típico de Okayama, cerca de la estación. [Restaurante por elegir]', wiki: 'Chirashizushi', lat: 34.6655, lng: 133.9185, cat: 'comida' },
         { type: 'leg', time: '14:15', text: 'Recoger maletas · JR Sanyo Line Okayama → Kurashiki · 17 min · ~¥330' },
         { type: 'stop', time: '15:00', name: 'Barrio histórico Bikan', jp: '倉敷美観地区', note: 'Canales con sauces, almacenes blancos, paseo en barca.', wiki: 'Kurashiki', lat: 34.5955, lng: 133.7718, cat: 'visitas' },
         { type: 'stop', time: '15:45', name: 'Ohara Museum of Art', jp: '大原美術館', note: 'Primer museo de arte occidental de Japón. Cierra a las 17:00 y los lunes.', wiki: 'Ōhara Museum of Art', lat: 34.5961, lng: 133.7708, cat: 'visitas' },
